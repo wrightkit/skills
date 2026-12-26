@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0](https://github.com/wrightkit/skills/compare/v1.0.0...v1.1.0) (2026-12-26)
+
+
+### Features
+
+* **wright:** document baseline records and delta output ([266a44b](https://github.com/wrightkit/skills/commit/266a44b3c02227947e91bf77d289dadee20b6e7b))
+* **wright:** document baseline records and delta output ([cdc2462](https://github.com/wrightkit/skills/commit/cdc246290c880fc63461c07b4f53c1c07cec823c))
+
 ## 1.0.0 (2026-10-19)
 
 
